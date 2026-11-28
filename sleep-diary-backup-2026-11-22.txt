@@ -1,0 +1,3 @@
+{
+  "sleep-day-2026-11-21": "{\"bedTime\":\"23:38\",\"upTime\":\"07:38\",\"fallAsleep\":30,\"awakenings\":3,\"awakeMinutes\":9,\"quality\":4,\"wakeAlert\":2,\"dreams\":2,\"morningNote\":\"beaches\"}"
+}
