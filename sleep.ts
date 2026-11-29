@@ -1200,7 +1200,7 @@ function showTheme(dark: boolean): void {
   themeToggle.setAttribute('aria-checked', dark ? 'true' : 'false');
 }
 
-showTheme(document.documentElement.dataset.theme === 'light');
+//showTheme(document.documentElement.dataset.theme === 'light');
 
 themeToggle.addEventListener('click', function () {
   const dark = document.documentElement.dataset.theme !== 'dark';

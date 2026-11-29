@@ -993,7 +993,7 @@ function showTheme(dark) {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light';
     themeToggle.setAttribute('aria-checked', dark ? 'true' : 'false');
 }
-showTheme(document.documentElement.dataset.theme === 'light');
+//showTheme(document.documentElement.dataset.theme === 'light');
 themeToggle.addEventListener('click', function () {
     const dark = document.documentElement.dataset.theme !== 'dark';
     showTheme(dark);
