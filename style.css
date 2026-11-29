@@ -5,8 +5,8 @@
   --page: #c0c3da;      /* page background */
   --card: #1e2440;      /* panels and inputs */
   --line: #343b60;      /* borders and grid lines */
-  --text: #ece6d8;      /* main text */
-  --muted: #a2a8c0;     /* secondary text */
+  --text: #2a1f05;      /* main text */
+  --muted: #353947;     /* secondary text */
   --accent: #e8b86d;    /* selected buttons */
   --on-accent: #1a1a1a; /* text on selected buttons */
   --asleep: #3987e5;    /* chart colour: main series */
@@ -80,11 +80,11 @@ button { cursor: pointer; }
   width: 22px;
   height: 22px;
   border-radius: 50%;
-  background: var(--text);
+  background: var(--asleep);
   transition: transform 0.2s;
 }
 .theme-toggle[aria-checked="true"] { background: var(--accent); border-color: var(--accent); }
-.theme-toggle[aria-checked="true"]::after { transform: translateX(22px); background: var(--on-accent); }
+.theme-toggle[aria-checked="true"]::after { transform: translateX(22px); background: var(--asleep); }
 .theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 /* ---------- Day and week navigation ---------- */
@@ -109,7 +109,7 @@ button { cursor: pointer; }
 .field { margin: 18px 0; }
 .label { margin-bottom: 6px; }
 .hint { color: var(--muted); font-size: 15px; }
-input[type="time"], input[type="number"], input[type="text"], textarea {
+input[type="time"] {color: var(--text)}, input[type="number"], input[type="text"], textarea {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: 10px;
